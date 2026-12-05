@@ -2,9 +2,9 @@
 
 # Lumora Client for Minecraft Bedrock on Windows
 
-Lumora Client is a customizable HUD client for Minecraft Bedrock Edition on Windows. Track frame times and clicks, move your coordinates and compass, and choose which of the 124 modules to enable.
+Lumora Client is a customizable HUD client for Minecraft Bedrock Edition on Windows. Track frame times and clicks, move your coordinates and compass, and choose which of the 125 modules to enable.
 
-**[Download for Windows x64](https://github.com/lumoramc/lumora-client/releases/latest/download/Lumora-Client-Installer.exe)** · [Release notes](https://github.com/lumoramc/lumora-client/releases/latest)
+**[Download for Windows x64](https://github.com/lumoramc/lumora-client/releases/latest/download/Lumora-Client-Installer.exe)** В· [Release notes](https://github.com/lumoramc/lumora-client/releases/latest)
 
 ## Getting started
 
@@ -30,10 +30,8 @@ Lumora runs on 64-bit Windows with Minecraft Bedrock for Windows. The following 
 
 | Minecraft for Windows package versions |
 | --- |
-| `1.26.6301.0`, `1.26.6201.0`, `1.26.6005.0`, `1.26.5203.0`, `1.26.5101.0`, `1.26.5004.0` |
-| `1.26.4501.0`, `1.26.4403.0`, `1.26.4201.0`, `1.26.4005.0` |
-
-Package `1.26.6501.0` (26.65) has a complete experimental adapter. In-game validation is ongoing.
+| `1.26.6501.0`, `1.26.6301.0`, `1.26.6201.0`, `1.26.6005.0`, `1.26.5203.0`, `1.26.5101.0` |
+| `1.26.5004.0`, `1.26.4501.0`, `1.26.4403.0`, `1.26.4201.0`, `1.26.4005.0` |
 
 ## Automatic updates
 
